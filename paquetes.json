@@ -129,6 +129,25 @@
    "size": 12268,
    "sha256": "0551859b1e03a89c21e9d2ac6e9d837d57dec5b3655dc840586c59b2802d27dc",
    "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-glitch-0.1.0/forge-glitch-0.1.0.fcpak"
+  },
+  {
+   "id": "forge-grain",
+   "name": {
+    "es": "Forge Grain",
+    "en": "Forge Grain"
+   },
+   "description": {
+    "es": "Grano de película realista y ajustable: formato e ISO, grano por capa de color, motas, pelos y seis modos de mezcla.",
+    "en": "Realistic, adjustable film grain: format and ISO, per-dye grain, specks, hairs and six blend modes."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "0.1.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 15899,
+   "sha256": "d404b14386d3a5cb655e80157adf383b4f902f6a6ce0b9c26303c80d9861e907",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-grain-0.1.0/forge-grain-0.1.0.fcpak"
   }
  ]
 }
