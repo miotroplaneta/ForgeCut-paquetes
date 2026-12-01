@@ -148,6 +148,25 @@
    "size": 15899,
    "sha256": "d404b14386d3a5cb655e80157adf383b4f902f6a6ce0b9c26303c80d9861e907",
    "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-grain-0.1.0/forge-grain-0.1.0.fcpak"
+  },
+  {
+   "id": "forge-rec-overlay",
+   "name": {
+    "es": "Forge REC Overlay",
+    "en": "Forge REC Overlay"
+   },
+   "description": {
+    "es": "Interfaz de videocámara y CCTV sobre el video: REC, PAUSE, PLAY, REWIND, código de tiempo, cámara y batería, con líneas, grano y glitches.",
+    "en": "Camcorder and CCTV on-screen display: REC, PAUSE, PLAY, REWIND, timecode, camera and battery, with scanlines, grain and glitches."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "0.1.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 21252,
+   "sha256": "accd3a0bf1dec6cac87d73fe08df14aecd2b2392965220c56e1542f586e9e1f3",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-rec-overlay-0.1.0/forge-rec-overlay-0.1.0.fcpak"
   }
  ]
 }
