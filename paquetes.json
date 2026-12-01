@@ -167,6 +167,25 @@
    "size": 21252,
    "sha256": "accd3a0bf1dec6cac87d73fe08df14aecd2b2392965220c56e1542f586e9e1f3",
    "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-rec-overlay-0.1.0/forge-rec-overlay-0.1.0.fcpak"
+  },
+  {
+   "id": "forge-glow",
+   "name": {
+    "es": "Forge Glow",
+    "en": "Forge Glow"
+   },
+   "description": {
+    "es": "Bordes que brillan alrededor de objetos recortados, máscaras o texto: núcleo, halo, anillos, líneas de barrido holográficas, temblor, glitches y transiciones de entrada y salida.",
+    "en": "Glowing edges around masked objects, rotoscoped foregrounds or text: core, halo, rings, holographic scanlines, jitter, glitches and in/out transitions."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "0.1.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 22098,
+   "sha256": "c431005c971d239900b226132f475a7f2a07a74590f0e9d8abef598db66e1be9",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-glow-0.1.0/forge-glow-0.1.0.fcpak"
   }
  ]
 }
