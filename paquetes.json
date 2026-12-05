@@ -17,6 +17,21 @@
    "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/sonidos-forgecut-1.0.0/sonidos-forgecut-1.0.0.fcpak"
   },
   {
+   "id": "stickers-forgecut",
+   "name": {
+    "es": "Stickers ForgeCut",
+    "en": "ForgeCut Stickers"
+   },
+   "type": "stickers",
+   "version": "1.0.0",
+   "count": 190,
+   "license": "MIT",
+   "author": "Microsoft (Fluent Emoji)",
+   "size": 6561116,
+   "sha256": "bebc9de6e8233c985cffada7e521a2f6cdaab29e1048cd1f0db3de713c63cbd2",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/stickers-forgecut-1.0.0/stickers-forgecut-1.0.0.fcpak"
+  },
+  {
    "id": "forge-rain",
    "name": {
     "es": "Forge Rain",
