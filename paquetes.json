@@ -201,6 +201,367 @@
    "size": 22098,
    "sha256": "c431005c971d239900b226132f475a7f2a07a74590f0e9d8abef598db66e1be9",
    "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-glow-0.1.0/forge-glow-0.1.0.fcpak"
+  },
+  {
+   "id": "forge-fire",
+   "name": {
+    "es": "Forge Fuego",
+    "en": "Forge Fire"
+   },
+   "description": {
+    "es": "Llamas realistas que suben desde un borde de la imagen, con humo, brillo sobre la escena y colores a tu gusto.",
+    "en": "Realistic flames rising from an edge of the frame, with smoke, glow on the scene and your own colours."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8199,
+   "sha256": "a70f04e810f6fd1d35c0ab4131b7d8372fa60b7ecdd867bef2773d7f215c7fc9",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-fire-1.0.0/forge-fire-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-sparks",
+   "name": {
+    "es": "Forge Chispas",
+    "en": "Forge Sparks"
+   },
+   "description": {
+    "es": "Brasas, chispas de soldadura, polvo de hadas o ceniza: partículas que suben o caen con viento, estela y brillo.",
+    "en": "Embers, welding sparks, fairy dust or ash: particles rising or falling with wind, trails and glow."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8509,
+   "sha256": "20128f92e025a3c4b913896bb77a8bfc156c0ecb586708d4c77121b42d7bf5f2",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-sparks-1.0.0/forge-sparks-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-snow",
+   "name": {
+    "es": "Forge Nieve",
+    "en": "Forge Snow"
+   },
+   "description": {
+    "es": "Nieve en capas con profundidad: copos lejanos nítidos y cercanos desenfocados, viento, vaivén y bruma fría.",
+    "en": "Layered snow with depth: sharp far flakes and blurred near ones, wind, sway and a cold haze."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7846,
+   "sha256": "3ba03ab3b988697690ea374b0172b952629a21a51684032a07d7716bed70fec9",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-snow-1.0.0/forge-snow-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-dust",
+   "name": {
+    "es": "Forge Polvo y Luciérnagas",
+    "en": "Forge Dust & Fireflies"
+   },
+   "description": {
+    "es": "Partículas que flotan en el aire: polvo en un rayo de luz, luciérnagas que parpadean, esporas o motas mágicas.",
+    "en": "Particles floating in the air: dust in a light beam, blinking fireflies, spores or magic motes."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8700,
+   "sha256": "6abb0c2513ab6077c92b898b480f51dfb2d1a97d103adca6ca185b8f9f2593d9",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-dust-1.0.0/forge-dust-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-confetti",
+   "name": {
+    "es": "Forge Confeti",
+    "en": "Forge Confetti"
+   },
+   "description": {
+    "es": "Confeti de fiesta que cae girando y dando vueltas, en rectángulos o círculos, con arcoíris o tus colores.",
+    "en": "Party confetti falling, spinning and flipping, as rectangles or circles, rainbow or your own colours."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8491,
+   "sha256": "4ff768e798daea8063b9d7ce2f9a09507f80611d7c7a1ab581141b3e76b16c43",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-confetti-1.0.0/forge-confetti-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-bubbles",
+   "name": {
+    "es": "Forge Burbujas",
+    "en": "Forge Bubbles"
+   },
+   "description": {
+    "es": "Burbujas que suben y se mueven, con reflejo, borde de colores tornasol y la imagen deformada dentro.",
+    "en": "Rising, wobbling bubbles with a highlight, an iridescent rim and the picture refracted inside."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7887,
+   "sha256": "2d0d512fbf9ea9057a828b2526f703ddf089728518ac6a7d871a5ef16f494e66",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-bubbles-1.0.0/forge-bubbles-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-smoke",
+   "name": {
+    "es": "Forge Humo y Niebla",
+    "en": "Forge Smoke & Fog"
+   },
+   "description": {
+    "es": "Niebla baja, humo denso, bruma o vapor que se mueve en la dirección que quieras, del color que quieras.",
+    "en": "Ground fog, thick smoke, haze or steam moving in any direction, in any colour."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7685,
+   "sha256": "9991df74f761a832e5c58358574ef83fb1d0bea68c581efff0ece33a697cfc53",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-smoke-1.0.0/forge-smoke-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-light-rays",
+   "name": {
+    "es": "Forge Rayos de Luz",
+    "en": "Forge Light Rays"
+   },
+   "description": {
+    "es": "Rayos de luz volumétricos que salen de las partes brillantes de la imagen o de un punto, como sol entre árboles.",
+    "en": "Volumetric light rays streaming from the bright parts of the picture or a point, like sun through trees."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7758,
+   "sha256": "4470a4615cfaca3c5924b2ff6a8bdc6e85397c98473b7fd4b528da7fdfab6483",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-light-rays-1.0.0/forge-light-rays-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-lens-flare",
+   "name": {
+    "es": "Forge Destello de Lente",
+    "en": "Forge Lens Flare"
+   },
+   "description": {
+    "es": "Destello de lente con núcleo, halo, línea anamórfica, anillo y reflejos fantasma; se puede mover y parpadear.",
+    "en": "Lens flare with core, halo, anamorphic streak, ring and ghosts; it can move and flicker."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8319,
+   "sha256": "51dcd70db7bcb72f9161b936923a39012db34adbcec73029d827de0be3f3f447",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-lens-flare-1.0.0/forge-lens-flare-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-light-leaks",
+   "name": {
+    "es": "Forge Filtraciones de Luz",
+    "en": "Forge Light Leaks"
+   },
+   "description": {
+    "es": "Manchas de luz de colores que entran y se mueven como en una cámara de película, cálidas, rosas o frías.",
+    "en": "Coloured light leaks drifting in like on a film camera: warm, pink or cold."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7268,
+   "sha256": "33e9ce3280a4889dddc38e8f3e133cd863ef462e7436ba90c98c178e5824d7ea",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-light-leaks-1.0.0/forge-light-leaks-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-bokeh",
+   "name": {
+    "es": "Forge Luces Bokeh",
+    "en": "Forge Bokeh Lights"
+   },
+   "description": {
+    "es": "Luces desenfocadas que flotan y laten, redondas o hexagonales, con borde brillante, para fondos y transiciones.",
+    "en": "Floating, pulsing out-of-focus lights, round or hexagonal, with a bright rim, for backgrounds and transitions."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8159,
+   "sha256": "1d6756e7e3ae409dd60a6783d28845236b509a4a4584f9e05810656f28db6f70",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-bokeh-1.0.0/forge-bokeh-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-lightning",
+   "name": {
+    "es": "Forge Rayos",
+    "en": "Forge Lightning"
+   },
+   "description": {
+    "es": "Relámpagos con ramas que caen cada tanto, con brillo y destello que ilumina toda la escena.",
+    "en": "Branching lightning bolts striking now and then, with a glow and a flash lighting the whole scene."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8866,
+   "sha256": "f3742c9cc20501a2fc89efab73771692d74361109eae3ba6ad9e13e4445a1c42",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-lightning-1.0.0/forge-lightning-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-shockwave",
+   "name": {
+    "es": "Forge Onda Expansiva",
+    "en": "Forge Shockwave"
+   },
+   "description": {
+    "es": "Onda expansiva que deforma la imagen al pasar, con separación de colores, brillo y destello inicial.",
+    "en": "A shockwave that bends the picture as it passes, with colour fringing, glow and an initial flash."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8043,
+   "sha256": "484cb1fb8f7c76d0ea791477beb6baff1690e1c53ad3a10bbe8a5bac2beb6926",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-shockwave-1.0.0/forge-shockwave-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-fireworks",
+   "name": {
+    "es": "Forge Fuegos Artificiales",
+    "en": "Forge Fireworks"
+   },
+   "description": {
+    "es": "Fuegos artificiales que suben y estallan en el cielo con chispas que caen, en arcoíris o en tus colores.",
+    "en": "Fireworks rising and bursting in the sky with falling sparks, rainbow or in your own colours."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8882,
+   "sha256": "8fabf1d28e3702b6a3ff9eb2ec92b5b41e26124ecb8b8d3cabc8feb1b8482057",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-fireworks-1.0.0/forge-fireworks-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-warp",
+   "name": {
+    "es": "Forge Velocidad Luz",
+    "en": "Forge Warp Speed"
+   },
+   "description": {
+    "es": "Estrellas que pasan a toda velocidad desde un punto, como un salto al hiperespacio, con brillo central.",
+    "en": "Stars rushing past from a point, like a jump to hyperspace, with a central glow."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8047,
+   "sha256": "0a357d6e9622c163739e06e37a7c471fcfbd3a922c165e2f6a55a6aae042b5a9",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-warp-1.0.0/forge-warp-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-sparkle",
+   "name": {
+    "es": "Forge Destellos",
+    "en": "Forge Sparkles"
+   },
+   "description": {
+    "es": "Destellos en forma de estrella que aparecen y brillan sobre las zonas claras: joyas, agua, magia.",
+    "en": "Star-shaped glints popping and twinkling on the bright areas: jewels, water, magic."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 8023,
+   "sha256": "e948df324628f085230545dd74653d3c77c279d0d0e61086ed27892bd1ad9a7d",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-sparkle-1.0.0/forge-sparkle-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-heat-haze",
+   "name": {
+    "es": "Forge Calor",
+    "en": "Forge Heat Haze"
+   },
+   "description": {
+    "es": "El aire que tiembla por el calor: deforma la imagen como sobre el asfalto caliente, un desierto o un motor.",
+    "en": "Air shimmering with heat: bends the picture like over hot asphalt, a desert or an engine."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7261,
+   "sha256": "b246e05775e71e7f6ece517b4bce8b365ac8f36771360794843960c218e3b19b",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-heat-haze-1.0.0/forge-heat-haze-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-underwater",
+   "name": {
+    "es": "Forge Bajo el Agua",
+    "en": "Forge Underwater"
+   },
+   "description": {
+    "es": "La escena como bajo el agua: ondas que la mueven, reflejos de luz en el fondo, rayos desde arriba y color del mar.",
+    "en": "The scene as if under water: waves moving it, light caustics, rays from above and a sea tint."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7676,
+   "sha256": "66c6c236850537a99cdd82db49c1f2397bc01282b5a9ac01035e2b11d7437610",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-underwater-1.0.0/forge-underwater-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-film-burn",
+   "name": {
+    "es": "Forge Película Quemada",
+    "en": "Forge Film Burn"
+   },
+   "description": {
+    "es": "Quemado de película: una mancha naranja y blanca que entra desde una esquina, sola o con la cantidad que elijas; ideal para transiciones.",
+    "en": "Film burn: an orange and white burn coming in from a corner, automatic or by amount; great for transitions."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 7829,
+   "sha256": "0d71c21bedfc25b8ef75ec5bfb1de32d9aa87944812a362b39b1d26e82b976d3",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-film-burn-1.0.0/forge-film-burn-1.0.0.fcpak"
   }
  ]
 }
