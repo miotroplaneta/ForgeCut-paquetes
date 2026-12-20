@@ -562,6 +562,25 @@
    "size": 7829,
    "sha256": "0d71c21bedfc25b8ef75ec5bfb1de32d9aa87944812a362b39b1d26e82b976d3",
    "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-film-burn-1.0.0/forge-film-burn-1.0.0.fcpak"
+  },
+  {
+   "id": "forge-speed-lines",
+   "name": {
+    "es": "Forge Líneas de Velocidad",
+    "en": "Forge Speed Lines"
+   },
+   "description": {
+    "es": "Las líneas de velocidad del anime: rodean al personaje cuando corre, golpea o se sorprende. Hacia un punto o de lado, con zona libre, forma, color, movimiento y arrastre de la imagen a tu gusto.",
+    "en": "Anime speed lines: they surround the character when running, hitting or surprised. Towards a point or sideways, with your own clear area, shape, colours, movement and picture drag."
+   },
+   "type": "video-effect",
+   "tier": "pro",
+   "version": "1.0.0",
+   "license": "Propietaria",
+   "author": "ForgeMasterCut",
+   "size": 14589,
+   "sha256": "e6520140fcf34ac746b9e0e7350fac22f6db2df16093143be09b5d1c4c7e1165",
+   "url": "https://github.com/miotroplaneta/ForgeCut-paquetes/releases/download/forge-speed-lines-1.0.0/forge-speed-lines-1.0.0.fcpak"
   }
  ]
 }
